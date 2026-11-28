@@ -13,8 +13,8 @@ header {
 }
  
 .logo {
-    width: 45px;
-    height: 45px;
+    width: auto;
+    height: 40px;
     vertical-align: middle;
 }
  
@@ -83,7 +83,7 @@ h2 {
 }
  
 .hero {
-    background-image: url("images/hero.jpg");
+    background-image: url("1st page.png");
     background-size: cover;
     background-position: center;
     border: 1px solid #2a2622;
@@ -156,4 +156,105 @@ footer {
     font-family: "Courier New", monospace;
     font-size: 0.85em;
 }
- 
+ h1 a {
+    color: #ece6dc;
+    text-decoration: none;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid #ff4fd8;
+    margin-bottom: 20px;
+}
+
+caption {
+    font-family: "Courier New", monospace;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #b388ff;
+    padding: 10px;
+}
+
+th {
+    background-color: #ff4fd8;
+    color: #000000;
+    text-transform: uppercase;
+}
+
+td, th {
+    padding: 12px;
+    border: 1px solid #2a2622;
+}
+
+td {
+    text-align: center;
+}
+
+.text {
+    text-align: left;
+}
+
+tr:nth-of-type(odd) {
+    background-color: #151310;
+}
+
+
+video {
+    width: 640px;
+    height: 360px;
+    max-width: 100%;
+    object-fit: cover;
+    background-color: #000000;
+    border: 3px solid #ff4fd8;
+}
+/* Join page - form */
+form {
+    width: 60%;
+    padding: 25px 30px;
+    background-color: #151310;
+    border-top: 3px solid #ff4fd8;
+}
+
+form label,
+.label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    background-color: #0b0a09;
+    color: #ece6dc;
+    border: 1px solid #2a2622;
+}
+
+.checks label {
+    display: inline;
+    font-weight: normal;
+    margin-right: 15px;
+}
+
+input[type="submit"] {
+    margin-top: 20px;
+    padding: 12px 30px;
+    background-color: #ff4fd8;
+    color: #000000;
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #ffffff;
+}
