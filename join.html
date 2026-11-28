@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sign up to become a member of PLUR Collective, a Phoenix EDM community.">
+    <meta name="keywords" content="PLUR, rave, EDM, electronic music, community, events, kandi, Phoenix">
+    <meta name="author" content="Amy Truong">
+    <title>PLUR Collective | Join Us</title>
+    <link rel="stylesheet" href="plur.css">
+</head>
+<body>
+    <div id="wrapper">
+        <header>
+          <img src="rave.png" alt="PLUR Collective logo" class="logo">  
+            <h1><a href="index.html">PLUR Collective</a></h1>
+            <p class="tagline">Peace &middot; Love &middot; Unity &middot; Respect</p>
+        </header>
+ 
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="kandi.html">Kandi Corner</a></li>
+                <li><a href="join.html" class="active">Join Us</a></li>
+            </ul>
+        </nav>
+ 
+        <main>
+            <h2>Join the Collective</h2>
+            <p>Ready to find your personal rave family? Fill out the form below to become a member of PLUR Collective. Membership is free! Once you sign up, we will reach out with our upcoming meetups, the group chat link, and everything you need to know before your first event with us.</p>
+
+            <form action="#">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" min="18" max="99">
+
+                <label for="heard">How did you hear about us?</label>
+                <select id="heard" name="heard">
+                    <option value="friend">A friend</option>
+                    <option value="social">Social media</option>
+                    <option value="event">At an event</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <span class="label">Interests:</span>
+                <div class="checks">
+                    <input type="checkbox" id="meetups" name="interests" value="meetups">
+                    <label for="meetups">Meetups</label>
+                    <input type="checkbox" id="kandi" name="interests" value="kandi">
+                    <label for="kandi">Kandi nights</label>
+                    <input type="checkbox" id="trips" name="interests" value="trips">
+                    <label for="trips">Festival trips</label>
+                </div>
+
+                <label for="about">Tell us about yourself:</label>
+                <textarea id="about" name="about" rows="4"></textarea>
+
+                <input type="submit" value="Sign Up">
+            </form>
+
+            <h2>What Happens Next?</h2>
+            <p>After you submit the form, a member of our team will email you within a few days. You will be invited to our next New Member Meetup, where you can meet a few of us in person before heading to a show together! Check out our <a href="events.html">Events</a> page to see what is coming up.</p>
+        </main>
+
+        <footer>
+            <small>Copyright &copy; 2026 PLUR Collective | Designed by Amy Truong<br>
+            <a href="mailto:hello@plurcollective.com">hello@plurcollective.com</a></small>
+        </footer>
+    </div>
+</body>
+</html>
+ 
