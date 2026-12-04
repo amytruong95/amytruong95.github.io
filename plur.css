@@ -201,14 +201,13 @@ tr:nth-of-type(odd) {
 
 
 video {
-    width: 640px;
-    height: 360px;
+    width: 270px;
+    height: 480px;
     max-width: 100%;
-    object-fit: cover;
     background-color: #000000;
     border: 3px solid #ff4fd8;
 }
-/* Join page - form */
+
 form {
     width: 60%;
     padding: 25px 30px;
@@ -257,4 +256,30 @@ input[type="submit"] {
 
 input[type="submit"]:hover {
     background-color: #ffffff;
+}
+.page-img {
+    width: 100%;
+    max-width: 700px;
+    height: 350px;
+    object-fit: cover;
+    border: 3px solid #ff4fd8;
+}
+
+ol li {
+    margin-bottom: 8px;
+}
+.howto {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.howto ol {
+    flex: 1;
+    margin-top: 0;
+}
+
+.howto video {
+    flex: none;
+    border: 3px solid #ff4fd8;
 }
